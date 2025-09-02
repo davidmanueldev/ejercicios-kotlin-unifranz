@@ -1,6 +1,18 @@
+<style>
+  * {
+    font-family: "JetBrainsMono Nerd Font Mono", monospace !important;
+  }
+  
+  code {
+    font-family: "JetBrainsMono Nerd Font Mono", monospace !important;
+  }
+</style>
+
 # Ejercicios de Kotlin
 
 ## Estudiante: David Manuel Mamani Huanca
+
+## [Enlace al Repositorio de GitHub Aquí 👈](https://github.com/davidmanueldev/ejercicios-kotlin-unifranz)
 
 ## 1. Notificaciones móviles
 
@@ -173,8 +185,9 @@ Completa la función `main()` para que llame a la función `printFinalTemperatur
 
 Debes pasar argumentos para la fórmula de conversión y temperatura. Sugerencia: Te recomendamos usar valores `Double` para evitar el truncamiento de `Integer` durante las operaciones de división.
 
-Salida en Pantalla:
+<br>
 
+Salida en Pantalla:
 ```
 27.0 degrees Celsius is 80.60 degrees Fahrenheit.
 350.0 degrees Kelvin is 76.85 degrees Celsius.
